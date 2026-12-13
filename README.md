@@ -66,3 +66,4 @@ Instructors can request education licenses for classroom and lab deployment thro
 Houdini and SideFX are trademarks of Side Effects Software Inc. Houdini Education is offered for student and instructor use under SideFX license terms; features and licensing may change by release.
 
 <!-- m:007f5ab200 -->
+
